@@ -1,0 +1,6 @@
+@BackgroundTaskApi_HostAddress = http://localhost:5215
+
+GET {{BackgroundTaskApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

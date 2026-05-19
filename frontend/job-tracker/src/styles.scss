@@ -1,0 +1,13 @@
+/* Tema pré-construído do Angular Material (M2 — azure-blue) */
+@import '@angular/material/prebuilt-themes/azure-blue.css';
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, 'Helvetica Neue', sans-serif;
+  background-color: #f4f6f8;
+  color: #212121;
+}
+
+/* Remove estilos do template padrão do Angular */
+* { box-sizing: border-box; }
